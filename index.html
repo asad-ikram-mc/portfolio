@@ -1087,7 +1087,7 @@ h2.hd{font-size:clamp(30px,4.6vw,52px);font-weight:800;letter-spacing:-.035em;li
     <article class="bx w3 tilt" onclick="tog(this)">
       <div class="bx-k"><span>Published</span><span class="bx-x">+</span></div>
       <div class="bx-t"><a href="https://web-scraping-guide.com/" target="_blank" rel="noopener" onclick="event.stopPropagation()" style="color:inherit;border-bottom:2px solid rgba(100,168,255,.4)">Web Scraping Guide</a> <span style="font-size:15px;color:var(--blue-l)">&#8599;</span></div>
-      <div class="bx-d">A free, continuously updated engineering guide to web data collection, including its legal and ethical limits. 23 sections, 91 libraries compared and 11 pipeline designs (as of September 2026).</div>
+      <div class="bx-d">A free, continuously updated engineering guide to web data collection, including its legal and ethical limits. 23 sections, 91 libraries compared, 11 pipeline designs and 491 dated field notes, each checked against its sources (December 2026).</div>
       <div class="btags"><span class="tg">91 libraries</span><span class="tg">Pipeline design</span><span class="tg">Legal and ethical limits</span></div>
       <div class="bx-b"><div class="bx-in"><ul>
         <li><b>The approach.</b> Resilient, large-scale web data collection that respects platform terms, using official APIs where available and polite rate limits.</li>
@@ -1673,6 +1673,8 @@ const ROLES=[
    '<b>48 models in the architecture</b> across text, image, video, time series, crisis detection and a page network; <b>about 10 running weekly</b> over <b>3.39 million comments</b>. Our AI/ML and back-end engineers wrote most of the model pipelines',
    'Seven-stage AWS pipeline from the Meta Graph API to the phone: collectors, S3 Tables and Athena, our own models first with DeepSeek below a confidence floor, RDS with pgvector and Bedrock',
    '<b>Network science</b>: a page affinity graph with Louvain communities and a collaboration match score that favours partners who open a new audience',
+   'Set the <b>model gates for Art-E</b>, the AI advisor: candidate models scored on 20 key questions, a refusal set and 31 prompt-injection tests on staging before any switch; Qwen3 tied Amazon Nova Pro at about a third of the cost',
+   'Ran <b>beta release readiness</b>: end-to-end tests of 14 app journeys, proven on a real Android phone in AWS Device Farm; an incident board whose containment steps ran in under 15 seconds in a staging drill; and an audit of every public endpoint',
    'Built the <b>QA and accuracy dashboards</b>, keeping model agreement separate from human-checked accuracy; read-only Meta permissions and no stored commenter identities'],
   ['NLP + LLMs','DeBERTa-v3','CLIP','Louvain','SageMaker','Bedrock'],'https://artemisai.co.uk'],
  ['Dubizzle Labs','Associate Software Engineer (Feb 2022), Data Engineer (Feb 2023), Senior Data Engineer (Feb 2024 to Aug 2024) · Lahore · dubizzle, Bayut, Zameen, OLX','Feb 2022 to Aug 2024',
